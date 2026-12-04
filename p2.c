@@ -1,3 +1,6 @@
+/*    NAME : Satyam Sangani
+      CLASS : F-3
+      ROOLL NO. : IT-124     */
 
 #include<stdio.h>
 
